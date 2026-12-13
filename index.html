@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bella — Flower Shop</title>
+  <meta name="description" content="Bella is a neighbourhood flower shop. Browse our bouquets and reserve yours for pickup or delivery.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="Bella home">
+        <span class="logo-mark" aria-hidden="true">✿</span> Bella
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Bouquets</a></li>
+          <li><a href="#reserve">Reserve</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <ul class="container hero-gallery" aria-label="Some of our bouquets">
+        <li><img src="images/image%201.jpg" width="2510" height="2560" alt="Large bouquet of deep red roses held in hand"></li>
+        <li><img src="images/images%202.jpeg" width="335" height="597" alt="White bridal bouquet of calla lilies, roses and snapdragons"></li>
+        <li><img src="images/Image%203.jpeg" width="494" height="619" alt="Pink, peach and cream roses with eucalyptus, wrapped in blush paper"></li>
+        <li><img src="images/images8.jpeg" width="204" height="247" alt="Yellow roses, sunflowers and daisies in a glass vase with a yellow bow"></li>
+        <li><img src="images/images9.jpeg" width="399" height="501" alt="Orange gerberas, cream roses and alstroemeria wrapped in kraft paper"></li>
+      </ul>
+      <div class="container hero-inner">
+        <p class="eyebrow">Fresh flowers, made with love</p>
+        <h1>Bouquets that say it beautifully</h1>
+        <p class="hero-text">Hand-tied arrangements from seasonal blooms, ready for pickup or delivered to someone special.</p>
+        <a href="#reserve" class="btn btn-primary">Reserve a bouquet</a>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="section">
+      <div class="container">
+        <h2 class="section-title">Our bouquets</h2>
+        <p class="section-intro">A small selection of our favourites. Every bouquet is made fresh on the day.</p>
+
+        <ul class="product-grid">
+          <li class="product-card" data-product="Blush Romance">
+            <div class="product-image tone-rose" role="img" aria-label="Pink roses bouquet"><span aria-hidden="true">🌹</span></div>
+            <div class="product-body">
+              <h3>Blush Romance</h3>
+              <p>Soft pink roses with eucalyptus and baby's breath.</p>
+              <div class="product-footer">
+                <span class="price">€45</span>
+                <button type="button" class="btn btn-small reserve-btn" data-product="Blush Romance">Reserve</button>
+              </div>
+            </div>
+          </li>
+          <li class="product-card" data-product="Sunny Morning">
+            <div class="product-image tone-sun" role="img" aria-label="Sunflower bouquet"><span aria-hidden="true">🌻</span></div>
+            <div class="product-body">
+              <h3>Sunny Morning</h3>
+              <p>Bright sunflowers, yellow craspedia and green foliage.</p>
+              <div class="product-footer">
+                <span class="price">€38</span>
+                <button type="button" class="btn btn-small reserve-btn" data-product="Sunny Morning">Reserve</button>
+              </div>
+            </div>
+          </li>
+          <li class="product-card" data-product="Tulip Garden">
+            <div class="product-image tone-tulip" role="img" aria-label="Mixed tulip bouquet"><span aria-hidden="true">🌷</span></div>
+            <div class="product-body">
+              <h3>Tulip Garden</h3>
+              <p>A cheerful mix of seasonal tulips in pastel tones.</p>
+              <div class="product-footer">
+                <span class="price">€32</span>
+                <button type="button" class="btn btn-small reserve-btn" data-product="Tulip Garden">Reserve</button>
+              </div>
+            </div>
+          </li>
+          <li class="product-card" data-product="Cherry Blossom">
+            <div class="product-image tone-blossom" role="img" aria-label="Cherry blossom branches"><span aria-hidden="true">🌸</span></div>
+            <div class="product-body">
+              <h3>Cherry Blossom</h3>
+              <p>Delicate blossom branches with white ranunculus.</p>
+              <div class="product-footer">
+                <span class="price">€52</span>
+                <button type="button" class="btn btn-small reserve-btn" data-product="Cherry Blossom">Reserve</button>
+              </div>
+            </div>
+          </li>
+          <li class="product-card" data-product="Wildflower Meadow">
+            <div class="product-image tone-meadow" role="img" aria-label="Wildflower bouquet"><span aria-hidden="true">🌼</span></div>
+            <div class="product-body">
+              <h3>Wildflower Meadow</h3>
+              <p>Daisies, chamomile and lavender, loosely tied.</p>
+              <div class="product-footer">
+                <span class="price">€35</span>
+                <button type="button" class="btn btn-small reserve-btn" data-product="Wildflower Meadow">Reserve</button>
+              </div>
+            </div>
+          </li>
+          <li class="product-card" data-product="Bella Signature">
+            <div class="product-image tone-signature" role="img" aria-label="Luxury mixed bouquet"><span aria-hidden="true">💐</span></div>
+            <div class="product-body">
+              <h3>Bella Signature</h3>
+              <p>Our florist's choice of the finest blooms of the week.</p>
+              <div class="product-footer">
+                <span class="price">€65</span>
+                <button type="button" class="btn btn-small reserve-btn" data-product="Bella Signature">Reserve</button>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Reservation -->
+    <section id="reserve" class="section section-tinted">
+      <div class="container narrow">
+        <h2 class="section-title">Reserve a bouquet</h2>
+        <p class="section-intro">Fill in the form and we'll have your bouquet ready. Fields marked <span aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
+
+        <div id="form-success" class="form-success" role="status" aria-live="polite" tabindex="-1" hidden></div>
+
+        <form id="reservation-form" class="reservation-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Full name *</label>
+              <input type="text" id="name" name="name" autocomplete="name" required maxlength="80" aria-describedby="name-error">
+              <p class="field-error" id="name-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+              <p class="field-error" id="email-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone *</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" required aria-describedby="phone-error">
+              <p class="field-error" id="phone-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="bouquet">Bouquet *</label>
+              <select id="bouquet" name="bouquet" required aria-describedby="bouquet-error">
+                <option value="">Choose a bouquet…</option>
+                <option value="Blush Romance">Blush Romance — €45</option>
+                <option value="Sunny Morning">Sunny Morning — €38</option>
+                <option value="Tulip Garden">Tulip Garden — €32</option>
+                <option value="Cherry Blossom">Cherry Blossom — €52</option>
+                <option value="Wildflower Meadow">Wildflower Meadow — €35</option>
+                <option value="Bella Signature">Bella Signature — €65</option>
+              </select>
+              <p class="field-error" id="bouquet-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="quantity">Quantity *</label>
+              <input type="number" id="quantity" name="quantity" min="1" max="20" step="1" value="1" required aria-describedby="quantity-error">
+              <p class="field-error" id="quantity-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="date">Pickup / delivery date *</label>
+              <input type="date" id="date" name="date" required aria-describedby="date-error">
+              <p class="field-error" id="date-error" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <fieldset class="field fulfilment" aria-describedby="fulfilment-error">
+            <legend>How would you like to receive it? *</legend>
+            <div class="radio-group">
+              <label class="radio"><input type="radio" name="fulfilment" value="pickup" checked> Pickup in store</label>
+              <label class="radio"><input type="radio" name="fulfilment" value="delivery"> Delivery</label>
+            </div>
+            <p class="field-error" id="fulfilment-error" aria-live="polite"></p>
+          </fieldset>
+
+          <div class="field" id="address-field">
+            <label for="address">Delivery address *</label>
+            <input type="text" id="address" name="address" autocomplete="street-address" aria-describedby="address-error">
+            <p class="field-error" id="address-error" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="message">Message or special requests</label>
+            <textarea id="message" name="message" rows="4" maxlength="300" aria-describedby="message-help message-error"></textarea>
+            <p class="field-help" id="message-help"><span id="message-count">0</span>/300 characters</p>
+            <p class="field-error" id="message-error" aria-live="polite"></p>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block" id="submit-btn">Reserve my bouquet</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- About / contact -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <h2 class="section-title align-left">About Bella</h2>
+          <p>Bella is a small, family-run flower shop that loves seasonal blooms. We hand-tie every bouquet to order and source our flowers from local growers whenever we can.</p>
+        </div>
+        <div class="contact-card">
+          <h3>Visit us</h3>
+          <address>
+            <p>Flower Street 12<br>1000 Your City</p>
+            <p><a href="tel:+000000000">+00 000 000 000</a><br>
+               <a href="mailto:hello@example.com">hello@example.com</a></p>
+          </address>
+          <h3>Opening hours</h3>
+          <dl class="hours">
+            <dt>Mon – Fri</dt><dd>9:00 – 19:00</dd>
+            <dt>Saturday</dt><dd>9:00 – 15:00</dd>
+            <dt>Sunday</dt><dd>Closed</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Bella Flower Shop</p>
+      <ul class="social">
+        <li><a href="#" aria-label="Bella on Instagram">Instagram</a></li>
+        <li><a href="#" aria-label="Bella on Facebook">Facebook</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/validation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
