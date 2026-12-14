@@ -1,10 +1,9 @@
-// Run with: node --test tests/
-const test = require('node:test');
-const assert = require('node:assert/strict');
-const fs = require('node:fs');
-const path = require('node:path');
+// Run with: npm test
+import test from 'node:test';
+import assert from 'node:assert/strict';
 
-const { validateReservation, todayISO } = require('../js/validation.js');
+import { validateReservation, todayISO } from '../src/lib/validation.js';
+import { BOUQUETS as PRODUCTS, BOUQUET_NAMES } from '../src/data/bouquets.js';
 
 const TODAY = '2026-06-15';
 const BOUQUETS = ['Blush Romance', 'Sunny Morning'];
@@ -93,14 +92,10 @@ test('todayISO formats a local date as YYYY-MM-DD', () => {
   assert.equal(todayISO(new Date(2026, 0, 5)), '2026-01-05');
 });
 
-test('bouquet dropdown options match the product cards', () => {
-  const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
-  const cards = [...html.matchAll(/<li class="product-card" data-product="([^"]+)"/g)].map(m => m[1]);
-  const reserveBtns = [...html.matchAll(/class="[^"]*reserve-btn[^"]*" data-product="([^"]+)"/g)].map(m => m[1]);
-  const select = html.match(/<select id="bouquet"[\s\S]*?<\/select>/)[0];
-  const options = [...select.matchAll(/<option value="([^"]+)"/g)].map(m => m[1]);
-
-  assert.ok(cards.length >= 6, 'at least 6 products');
-  assert.deepEqual(options, cards);
-  assert.deepEqual(reserveBtns, cards, 'each card has a Reserve button for its own bouquet');
+test('product data has at least 6 unique, complete bouquets', () => {
+  assert.ok(PRODUCTS.length >= 6, 'at least 6 products');
+  assert.equal(new Set(BOUQUET_NAMES).size, PRODUCTS.length, 'names are unique');
+  for (const b of PRODUCTS) {
+    assert.ok(b.name && b.description && b.price > 0 && b.emoji && b.tone, b.name);
+  }
 });
